@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">🥊Lutador de Boxe<br>🎮Jogador de Dying Light & Ark<br>🏀Gosto de basquete<br>🎞️Adoro Filmes</p>
+<p align="left">🥊Lutador de Boxe<br>🎮Jogador de Dying Light & Ark & Warzone<br>🏀Gosto de basquete<br>🎞️Adoro Filmes</p>
 
 ###
 
